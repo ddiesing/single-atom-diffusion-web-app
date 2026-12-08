@@ -2,7 +2,7 @@
 
 Interactive Monte Carlo simulation of a single silver adatom performing thermally activated hops on a triangular lattice of hollow sites on an Ag(111) surface.
 
-**Live demo:** [https://detlef.diesing.pro/random-walk/](https://detlef.diesing.pro/random-walk/?seed=1847528449)
+**Live demo:** [https://detlef-diesing.pro/random-walk/](https://detlef.diesing.pro/random-walk/?seed=1847528449)
 
 ## Scientific context
 
